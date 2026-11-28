@@ -8,3 +8,5 @@ plan.txt
 
 **/__pycache__/
 
+.github
+.github\workflows
